@@ -50,4 +50,16 @@ Dengan file utama:
 2. Masuk ke WordPress Admin → **Plugins → Add New → Upload Plugin**
 3. Upload dan aktifkan plugin
 4. Buat halaman baru → tambahkan shortcode:
+5. Publish halaman dan lihat hasilnya
 
+---
+
+## 🔄 Customisasi
+
+Untuk mengubah jumlah posting yang ditampilkan:
+
+1. Masuk ke **Settings → Latest Posts Plugin Enhanced**
+2. Masukkan jumlah yang diinginkan
+3. Simpan
+
+---
